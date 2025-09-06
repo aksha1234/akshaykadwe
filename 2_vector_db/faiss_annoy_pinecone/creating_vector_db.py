@@ -30,7 +30,7 @@ try:
     print(f"Vector dimension: {dimension}")
 
     # Define index name
-    index_name = "ragudemy"
+    index_name = "pinecone_1_index"
 
     # Check if index already exists
     existing_indexes = pc.list_indexes()

@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 import gradio as gr
 from PyPDF2 import PdfReader
 from langchain.text_splitter import CharacterTextSplitter
-from langchain_openai import OpenAIEmbeddings, ChatOpenAI
+from langchain_openai import OpenAIEmbeddings, ChatOpenAI, anthropic claude, ollama llama by meta, gro
 from langchain_community.vectorstores import FAISS
 from langchain.chains import RetrievalQA, LLMChain
 from langchain.prompts import PromptTemplate
@@ -19,7 +19,7 @@ load_dotenv()
 # Constants
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 100
-MAX_TOKENS = 4096
+MAX_TOKENS = 4096 
 MODEL_NAME = "gpt-4o-mini"
 TEMPERATURE = 0.4
 
